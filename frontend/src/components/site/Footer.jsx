@@ -29,12 +29,13 @@ export const Footer = () => {
           <div className="md:col-span-3">
             <p className="font-mono text-xs uppercase tracking-[0.25em] text-slate-400 mb-4">Contact</p>
             <p className="text-slate-200 py-1.5">www.zoopup.in</p>
-            <p className="text-slate-200 py-1.5">[Contact email]</p>
-            <p className="text-slate-200 py-1.5">[Contact phone]</p>
+            <a href="mailto:ceo@zoopup.in" data-testid="footer-email" className="block text-slate-200 py-1.5 hover:text-[#FFEF00]">ceo@zoopup.in</a>
+            <a href="tel:+8613073214908" data-testid="footer-phone" className="block text-slate-200 py-1.5 hover:text-[#FFEF00]">+86-13073214908</a>
+            <p className="text-slate-300 py-1.5 text-sm leading-relaxed" data-testid="footer-address">ZoopUp China, No.15-3, 3rd floor, Kengtou Village West Line, Nancun Town, Panyu District, Guangzhou, Guangdong, China-511440</p>
             <p className="text-slate-200 py-1.5">[Instagram / Facebook links]</p>
           </div>
         </div>
-        <p aria-hidden className="mt-16 font-display font-black text-[22vw] leading-[0.8] text-transparent select-none" style={{ WebkitTextStroke: "1px rgba(255,239,0,0.25)" }}>ZOOPUP</p>
+        <p aria-hidden className="mt-16 font-display font-black text-[17vw] leading-[0.8] text-transparent select-none" style={{ WebkitTextStroke: "1px rgba(255,239,0,0.25)" }}>ZOOPUP</p>
         <div className="mt-8 flex flex-col sm:flex-row justify-between gap-3 text-xs text-slate-400">
           <p>© {new Date().getFullYear()} ZoopUp. All rights reserved.</p>
           <Link to="/admin" data-testid="footer-admin-link" className="hover:text-white">Staff login</Link>

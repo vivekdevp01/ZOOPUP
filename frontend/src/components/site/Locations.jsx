@@ -1,4 +1,4 @@
-import { MapPin, Phone, Clock } from "lucide-react";
+import { MapPin, Phone, Clock, Mail } from "lucide-react";
 import { LOCATIONS } from "@/data/content";
 import { Reveal, SectionLabel } from "./Reveal";
 
@@ -18,6 +18,7 @@ export const Locations = () => (
               <div className="mt-6 space-y-3 text-sm text-slate-300">
                 <p className="flex gap-3"><MapPin size={16} className="text-[#14C3F7] shrink-0 mt-0.5" />{l.address}</p>
                 <p className="flex gap-3"><Phone size={16} className="text-[#14C3F7] shrink-0 mt-0.5" />{l.phone}</p>
+                {l.email && <a href={`mailto:${l.email}`} className="flex gap-3 hover:text-[#FFEF00]"><Mail size={16} className="text-[#14C3F7] shrink-0 mt-0.5" />{l.email}</a>}
                 <p className="flex gap-3"><Clock size={16} className="text-[#14C3F7] shrink-0 mt-0.5" />{l.hours}</p>
               </div>
             </div>
