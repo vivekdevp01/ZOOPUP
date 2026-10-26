@@ -36,7 +36,7 @@ export const EVENTS = [
 
 export const LOCATIONS = [
   { id: "loc-1", city: "Guangzhou, China", name: "ZoopUp China", address: "No.15-3, 3rd floor, Kengtou Village West Line, Nancun Town, Panyu District, Guangzhou City, Guangdong Province, China-511440", phone: "+86-13073214908", email: "ceo@zoopup.in", hours: "[Opening hours]" },
-  { id: "loc-2", city: "[City 2]", name: "ZoopUp [Centre Name 2]", address: "[Full address — to be added]", phone: "[Phone number]", hours: "[Opening hours]" },
+  { id: "loc-2", city: "Jalandhar, Punjab", name: "ZoopUp Jalandhar", address: "3rd floor, Above Zudio Showroom, Namdev Chowk, Jalandhar, Punjab-144001", phone: "9152-66-1100", email: "ceo@zoopup.in", hours: "[Opening hours]" },
   { id: "loc-3", city: "[City 3]", name: "ZoopUp [Centre Name 3]", address: "[Full address — to be added]", phone: "[Phone number]", hours: "[Opening hours]" },
 ];
 

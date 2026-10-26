@@ -30,6 +30,8 @@ export const Footer = () => {
             <p className="font-mono text-xs uppercase tracking-[0.25em] text-slate-400 mb-4">Contact</p>
             <p className="text-slate-200 py-1.5">www.zoopup.in</p>
             <a href="mailto:ceo@zoopup.in" data-testid="footer-email" className="block text-slate-200 py-1.5 hover:text-[#FFEF00]">ceo@zoopup.in</a>
+            <a href="tel:+919152661100" data-testid="footer-phone-india" className="block text-slate-200 py-1.5 hover:text-[#FFEF00]">+91 9152-66-1100</a>
+            <p className="text-slate-300 py-1.5 text-sm leading-relaxed" data-testid="footer-address-jalandhar">ZoopUp Jalandhar, 3rd floor, Above Zudio Showroom, Namdev Chowk, Jalandhar, Punjab-144001</p>
             <a href="tel:+8613073214908" data-testid="footer-phone" className="block text-slate-200 py-1.5 hover:text-[#FFEF00]">+86-13073214908</a>
             <p className="text-slate-300 py-1.5 text-sm leading-relaxed" data-testid="footer-address">ZoopUp China, No.15-3, 3rd floor, Kengtou Village West Line, Nancun Town, Panyu District, Guangzhou, Guangdong, China-511440</p>
             <p className="text-slate-200 py-1.5">[Instagram / Facebook links]</p>
