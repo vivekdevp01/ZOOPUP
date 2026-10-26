@@ -1,0 +1,73 @@
+{
+  "project_name": "ZoopUp",
+  "domain": "www.zoopup.in",
+  "brand_positioning": "India's Premier Luxury Boutique Gaming, VIP Bowling, VR Arena & Resto-Bar Lounge",
+  "competitor_benchmark": "Game Palacio (Outperforming in visual excitement, interactive energy, and seamless booking experience)",
+  "color_palette": {
+    "background_primary": "#07080E",
+    "background_secondary": "#0E101D",
+    "background_card": "#131627",
+    "brand_yellow": "#FFEF00",
+    "brand_cyan": "#14C3F7",
+    "brand_blue_accent": "#0A80C0",
+    "accent_magenta": "#FF2A85",
+    "text_primary": "#F8FAFC",
+    "text_muted": "#94A3B8",
+    "text_highlight": "#FFEF00",
+    "border_glow": "rgba(20, 195, 247, 0.2)",
+    "overlay_glass": "rgba(14, 16, 29, 0.85)"
+  },
+  "typography": {
+    "heading_font": "Outfit, sans-serif",
+    "display_font": "Syne, sans-serif",
+    "body_font": "Plus Jakarta Sans, sans-serif",
+    "mono_font": "JetBrains Mono, monospace",
+    "h1": "text-4xl sm:text-5xl lg:text-6xl font-black tracking-tight uppercase leading-none",
+    "h2": "text-2xl sm:text-3xl lg:text-4xl font-extrabold tracking-tight uppercase",
+    "h3": "text-xl sm:text-2xl font-bold tracking-normal",
+    "body": "text-base leading-relaxed font-normal text-slate-300"
+  },
+  "layout_strategy": {
+    "theme_mode": "Dark Luxury Neon Theme (Obsidian & Electric Yellow/Cyan)",
+    "grid_system": "Bento Grid protocol with irregular spans (col-span-8 for Hero highlights, col-span-4 for featured stats)",
+    "header_navigation": "Sticky glassmorphism header (backdrop-blur-xl bg-[#07080Eb3]) with z-50, logo badge, nav links, Quick Recharge CTA & Book Now button",
+    "sections": [
+      "Kinetic Hero with Line-by-Line Reveal & Spotlight",
+      "Live Category Navigator (Boutique Bowling, Arcade, VR, Redemption, Gift Games, Exclusive Activities, Resto-Bar)",
+      "Asymmetric Bento Grid Showcase of Gaming Zones",
+      "Party & VIP Event Host Packages (Birthdays, Corporate Nights, Stag/Hen)",
+      "Recharge Card Portal & Instant Balance Checker",
+      "Interactive Ticket / Package Booking Engine with Date, Slot & Guest Selection",
+      "Location Map & Hours Finder",
+      "High-Conversion Franchise & Group Booking Enquiry Modal/Form",
+      "Editorial Slow Marquee Ribbon"
+    ]
+  },
+  "media_assets": {
+    "bowling_hero": "https://images.unsplash.com/photo-1650314200456-a19942fd1c19?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzMjd8MHwxfHNlYXJjaHw0fHxib3dsaW5nJTIwYWxsZXklMjBuZW9uJTIwQXJjYWRlJTIwYmFyJTIwVlIlMjBnYW1pbmclMjByZXN0YXVyYW50JTIwbHV4dXJ5JTIwdmVudWV8ZW58MHx8fHwxNzkzMDIwNTg3fDA&ixlib=rb-4.1.0&q=85",
+    "arcade_zone": "https://images.unsplash.com/photo-1636070759654-5c93bbca2862?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzMjd8MHwxfHNlYXJjaHwyfHxib3dsaW5nJTIwYWxsZXklMjBuZW9uJTIwQXJjYWRlJTIwYmFyJTIwVlIlMjBnYW1pbmclMjByZXN0YXVyYW50JTIwbHV4dXJ5JTIwdmVudWV8ZW58MHx8fHwxNzkzMDIwNTg3fDA&ixlib=rb-4.1.0&q=85",
+    "vr_gaming": "https://images.unsplash.com/photo-1538388149542-5e24932d11a8?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzMzV8MHwxfHNlYXJjaHwyfHx2aXJ0dWFsJTIwcmVhbGl0eSUyMGhlYWRzZXQlMjBWUiUyMGdhbWluZyUyMGZyaWVuZHMlMjBwYXJ0eSUyMGFyY2FkZXxlbnwwfHx8fDE3OTMwMjA1OTN8MA&ixlib=rb-4.1.0&q=85",
+    "dining_cocktails": "https://images.unsplash.com/photo-1597075687490-8f673c6c17f6?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1Mjh8MHwxfHNlYXJjaHwyfHxsdXh1cnklMjBjb2NrdGFpbCUyMGZpbmUlMjBkaW5pbmclMjBmb29kJTIwYmFyJTIwcmVzdGF1cmFudCUyMG5lb24lMjBhdG1vc3BoZXJlfGVufDB8fHx8MTc5Mw0MjA1OTN8MA&ixlib=rb-4.1.0&q=85",
+    "gourmet_dish": "https://images.unsplash.com/photo-1679993387260-38824cf1a93a?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1Mjh8MHwxfHNlYXJjaHw0fHxsdXh1cnklMjBjb2NrdGFpbCUyMGZpbmUlMjBkaW5pbmclMjBmb29kJTIwYmFyJTIwcmVzdGF1cmFudCUyMG5lb24lMjBhdG1vc3BoZXJlfGVufDB8fHx8MTc5Mw0MjA1OTN8MA&ixlib=rb-4.1.0&q=85"
+  },
+  "motion_and_effects": {
+    "smooth_scroll": "Lenis smooth scrolling engine active on body",
+    "hero_reveal": "Framer Motion line-by-line staggered reveal with masked overflow hidden",
+    "marquee": "Slow editorial text ribbon running at background bottom for category keywords",
+    "card_hover": "Subtle border glow (#14C3F7) and image scale (1.05x zoom on hover)",
+    "micro_interactions": "Tactile active scale (0.98x) on buttons with cyan/yellow glowing outlines"
+  },
+  "testing_requirements": {
+    "attribute": "data-testid",
+    "rule": "All interactive elements, forms, navigation buttons, booking steps, payment buttons, and cards MUST include descriptive data-testid attributes in kebab-case."
+  },
+  "instructions_to_main_agent": {
+    "file_structure": "Use standard React JavaScript files (.js / .jsx).",
+    "routes": [
+      "/ -> Main Landing with Hero, Zones, Recharge, Packages, Booking & Enquiry",
+      "/booking/success -> Payment confirmation screen with booking summary & QR pass",
+      "/admin -> Admin Dashboard for viewing enquiries & online bookings"
+    ],
+    "brand_identity": "Build a hyper-polished, modern, high-energy gaming & luxury lounge frontend that surpasses www.gamepalacio.com in speed, aesthetics, and user conversion."
+  }
+}
