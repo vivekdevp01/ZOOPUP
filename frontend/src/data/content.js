@@ -2,8 +2,8 @@ export const NAV = [
   { id: "zones", label: "Zones" },
   { id: "parties", label: "Parties" },
   { id: "book", label: "Packages" },
-  { id: "recharge", label: "Recharge" },
-  { id: "dining", label: "Dining" },
+  { to: "/menu", label: "Menu" },
+  { to: "/gallery", label: "Gallery" },
   { id: "locations", label: "Locations" },
 ];
 

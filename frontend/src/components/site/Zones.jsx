@@ -1,18 +1,20 @@
+import { Link } from "react-router-dom";
 import { motion } from "framer-motion";
 import { ArrowUpRight } from "lucide-react";
 import { ZONES } from "@/data/content";
 import { Reveal, SectionLabel } from "./Reveal";
-import { scrollToId } from "@/lib/scroll";
+
+const MotionLink = motion.create(Link);
 
 const ZoneCard = ({ z, i }) => (
-  <motion.button
+  <MotionLink
+    to={`/zones/${z.key}`}
     data-testid={`zone-card-${z.key}`}
-    onClick={() => scrollToId("book")}
     initial={{ opacity: 0, y: 50 }}
     whileInView={{ opacity: 1, y: 0 }}
     viewport={{ once: true, amount: 0.1 }}
     transition={{ duration: 0.8, delay: (i % 3) * 0.08, ease: [0.22, 1, 0.36, 1] }}
-    className={`group relative overflow-hidden rounded-[28px] border border-white/10 hover:border-[#14C3F7]/70 transition-colors duration-300 text-left h-[300px] md:h-auto ${z.span}`}
+    className={`block group relative overflow-hidden rounded-[28px] border border-white/10 hover:border-[#14C3F7]/70 transition-colors duration-300 text-left h-[300px] md:h-auto ${z.span}`}
   >
     <img src={z.img} alt={z.title} loading="lazy" className="absolute inset-0 w-full h-full object-cover transition-transform duration-[1.2s] ease-out group-hover:scale-[1.07]" />
     <div className="absolute inset-0 bg-gradient-to-t from-[#07080E] via-[#07080E]/40 to-transparent" />
@@ -24,7 +26,7 @@ const ZoneCard = ({ z, i }) => (
       <h3 className="font-display font-extrabold text-2xl md:text-3xl text-white">{z.title}</h3>
       <p className="mt-2 text-sm md:text-base text-slate-300 max-w-md">{z.copy}</p>
     </div>
-  </motion.button>
+  </MotionLink>
 );
 
 export const Zones = () => (
@@ -36,7 +38,7 @@ export const Zones = () => (
           <h2 className="font-display font-black uppercase text-4xl sm:text-5xl lg:text-6xl leading-[0.95]">15 zones.<br /><span className="text-[#FFEF00]">Zero chill.</span></h2>
         </Reveal>
         <Reveal className="md:col-span-5" delay={0.1}>
-          <p className="text-slate-300 text-base md:text-lg leading-relaxed">Bowling, arcade, VR, bumper cars, laser tag, horror house, soft play, trampolines, go-karts, mirror maze, sports simulators, dining and party zones — all under one neon roof. Tap a zone to book.</p>
+          <p className="text-slate-300 text-base md:text-lg leading-relaxed">Bowling, arcade, VR, bumper cars, laser tag, horror house, soft play, trampolines, go-karts, mirror maze, sports simulators, dining and party zones — all under one neon roof. Tap a zone to explore.</p>
         </Reveal>
       </div>
       <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-12 md:auto-rows-[260px] md:grid-flow-dense gap-5">

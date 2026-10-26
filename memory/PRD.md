@@ -25,6 +25,7 @@ Dark neon brand site, Game Palacio categories (Bowling, Arcade/Gaming, VR, Redem
 ## Update (2026-10-26)
 - Zones expanded to 15: Bowling, Arcade, VR, Bumper Cars, Laser Tag, Horror House, Soft Play, Trampoline Park, Go-Karting, Mirror Maze, Cricket/Football/Golf Simulators, Dining & Bar, Party Area.
 - 15 AI-generated photos (customers playing) in /public/img/zones, used in hero, bento, events, dining.
+- Added after Game Palacio comparison: 15 zone detail pages (/zones/:key), /menu (sample, prices placeholder), /gallery (filters + lightbox), floating Book/Recharge/Contact dock (WhatsApp when number set in data/zoneDetails.js), cross-page nav, footer zone links. Cricket image regenerated without brand logos.
 
 ## Backlog
 - P0: Online payment via Razorpay (needs user keys); real locations, phone, email, socials; real package prices.

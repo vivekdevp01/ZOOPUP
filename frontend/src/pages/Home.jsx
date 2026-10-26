@@ -1,6 +1,6 @@
-import { useState } from "react";
-import { SmoothScroll } from "@/components/site/SmoothScroll";
-import { Header } from "@/components/site/Header";
+import { useEffect, useState } from "react";
+import { useLocation } from "react-router-dom";
+import { PageShell } from "@/components/site/PageShell";
 import { Hero } from "@/components/site/Hero";
 import { Marquee } from "@/components/site/Marquee";
 import { Zones } from "@/components/site/Zones";
@@ -10,15 +10,19 @@ import { Recharge } from "@/components/site/Recharge";
 import { Dining } from "@/components/site/Dining";
 import { Locations } from "@/components/site/Locations";
 import { Enquiry } from "@/components/site/Enquiry";
-import { Footer } from "@/components/site/Footer";
+import { scrollToId } from "@/lib/scroll";
 
 export default function Home() {
   const data = usePackages();
   const [kind, setKind] = useState("birthday");
+  const { state } = useLocation();
+  useEffect(() => {
+    if (!state?.scrollTo) return undefined;
+    const t = setTimeout(() => scrollToId(state.scrollTo), 350);
+    return () => clearTimeout(t);
+  }, [state]);
   return (
-    <main data-testid="home-page">
-      <SmoothScroll />
-      <Header />
+    <PageShell testId="home-page">
       <Hero />
       <Marquee />
       <Zones />
@@ -28,7 +32,6 @@ export default function Home() {
       <Dining />
       <Locations />
       <Enquiry kind={kind} setKind={setKind} />
-      <Footer />
-    </main>
+    </PageShell>
   );
 }
