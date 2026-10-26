@@ -12,10 +12,10 @@ export const Dining = () => {
       <div className="max-w-[1400px] mx-auto px-5 md:px-10 grid lg:grid-cols-12 gap-10 lg:gap-14 items-center">
         <div className="lg:col-span-6 grid grid-cols-5 gap-4">
           <div className="col-span-3 relative aspect-[3/4] overflow-hidden rounded-[28px] border border-white/10">
-            <motion.img style={{ y, scale: 1.18 }} src="/img/dining.jpg" alt="Cocktails at the ZoopUp bar" loading="lazy" className="absolute inset-0 w-full h-full object-cover" />
+            <motion.img style={{ y, scale: 1.18 }} src="/img/zones/dining.jpg" alt="Cocktails at the ZoopUp bar" loading="lazy" className="absolute inset-0 w-full h-full object-cover" />
           </div>
           <div className="col-span-2 self-end relative aspect-[3/4] overflow-hidden rounded-full border-[3px] border-black shadow-[6px_6px_0_#FFEF00]">
-            <img src="/img/dish.jpg" alt="Gourmet plate" loading="lazy" className="absolute inset-0 w-full h-full object-cover" />
+            <img src="/img/zones/party.jpg" alt="Gourmet plate" loading="lazy" className="absolute inset-0 w-full h-full object-cover" />
           </div>
         </div>
         <Reveal className="lg:col-span-6">

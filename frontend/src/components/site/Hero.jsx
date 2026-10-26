@@ -53,13 +53,13 @@ export const Hero = () => {
       <div className="relative max-w-[1400px] mx-auto px-5 md:px-10 grid lg:grid-cols-12 gap-12 lg:gap-8 items-center">
         <motion.div style={{ y: textY }} className="lg:col-span-7 relative z-10">
           <motion.p initial={{ opacity: 0, y: 12 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.1, duration: 0.6 }} className="font-mono text-xs uppercase tracking-[0.3em] text-[#14C3F7] mb-6">
-            Bowling · Arcade · VR · Dining · Parties
+            Bowling · Arcade · VR · Go-Karts · Simulators
           </motion.p>
           <h1 data-testid="hero-heading" className="font-display font-black leading-[0.92] tracking-tight text-5xl sm:text-7xl lg:text-[6.5rem]">
             {LINES.map((l, i) => <MaskLine key={l.text} {...l} i={i} />)}
           </h1>
           <motion.p initial={{ opacity: 0, y: 16 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.9, duration: 0.7 }} className="mt-8 max-w-lg text-base md:text-lg text-slate-300 leading-relaxed">
-            The loudest playground in town. Boutique bowling lanes, a full-blown arcade, VR worlds, prize games and a kitchen that keeps the party fed.
+            The loudest playground in town. Bowling, arcade, VR, go-karts, trampolines, laser tag, sports simulators and more — plus a kitchen that keeps the party fed.
           </motion.p>
           <motion.div initial={{ opacity: 0, y: 16 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 1.05, duration: 0.7 }} className="mt-10 flex flex-wrap gap-4">
             <button data-testid="hero-book-btn" onClick={() => scrollToId("book")} className="btn-zoop rounded-full px-7 py-4 font-display font-bold text-sm md:text-base inline-flex items-center gap-2">
@@ -78,7 +78,7 @@ export const Hero = () => {
             className="relative aspect-[4/5] w-full max-w-[520px] mx-auto rounded-[40px] border-[3px] border-black shadow-[10px_10px_0_#14C3F7] overflow-hidden"
             data-testid="hero-image-frame"
           >
-            <motion.img style={{ y: imgY, scale: 1.2 }} src="/img/hero.jpg" alt="Neon bowling lanes at ZoopUp" className="absolute inset-0 w-full h-full object-cover" />
+            <motion.img style={{ y: imgY, scale: 1.2 }} src="/img/zones/bowling.jpg" alt="Neon bowling lanes at ZoopUp" className="absolute inset-0 w-full h-full object-cover" />
             <div className="absolute inset-0 bg-gradient-to-t from-[#07080E]/80 via-transparent to-transparent" />
             <div className="absolute bottom-6 left-6 right-6 flex items-end justify-between" style={{ transform: "translateZ(60px)" }}>
               <div>

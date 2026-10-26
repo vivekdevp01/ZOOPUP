@@ -33,13 +33,13 @@ export const Zones = () => (
       <div className="grid md:grid-cols-12 gap-6 mb-14 items-end">
         <Reveal className="md:col-span-7">
           <SectionLabel>The playground</SectionLabel>
-          <h2 className="font-display font-black uppercase text-4xl sm:text-5xl lg:text-6xl leading-[0.95]">Six zones.<br /><span className="text-[#FFEF00]">Zero chill.</span></h2>
+          <h2 className="font-display font-black uppercase text-4xl sm:text-5xl lg:text-6xl leading-[0.95]">15 zones.<br /><span className="text-[#FFEF00]">Zero chill.</span></h2>
         </Reveal>
         <Reveal className="md:col-span-5" delay={0.1}>
-          <p className="text-slate-300 text-base md:text-lg leading-relaxed">Every category you love — bowling, gaming, VR, redemption, gift games and exclusive activities — under one neon roof. Tap a zone to book.</p>
+          <p className="text-slate-300 text-base md:text-lg leading-relaxed">Bowling, arcade, VR, bumper cars, laser tag, horror house, soft play, trampolines, go-karts, mirror maze, sports simulators, dining and party zones — all under one neon roof. Tap a zone to book.</p>
         </Reveal>
       </div>
-      <div className="grid grid-cols-1 md:grid-cols-12 md:auto-rows-[260px] gap-5">
+      <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-12 md:auto-rows-[260px] md:grid-flow-dense gap-5">
         {ZONES.map((z, i) => <ZoneCard key={z.key} z={z} i={i} />)}
       </div>
     </div>

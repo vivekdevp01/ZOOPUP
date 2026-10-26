@@ -22,6 +22,10 @@ Dark neon brand site, Game Palacio categories (Bowling, Arcade/Gaming, VR, Redem
 - Bookings saved with code, pay-at-venue (no online payment yet — Stripe sandbox not available for India).
 - Admin dashboard: bookings/enquiries, mark paid/contacted.
 
+## Update (2026-10-26)
+- Zones expanded to 15: Bowling, Arcade, VR, Bumper Cars, Laser Tag, Horror House, Soft Play, Trampoline Park, Go-Karting, Mirror Maze, Cricket/Football/Golf Simulators, Dining & Bar, Party Area.
+- 15 AI-generated photos (customers playing) in /public/img/zones, used in hero, bento, events, dining.
+
 ## Backlog
 - P0: Online payment via Razorpay (needs user keys); real locations, phone, email, socials; real package prices.
 - P1: Email/WhatsApp confirmation, food & drinks menu pages per location, gallery.
